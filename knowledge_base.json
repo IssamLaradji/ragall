@@ -1,0 +1,32 @@
+[
+  {
+    "doc_id": 0,
+    "chunk_id": 0,
+    "text": "Special relativity is a theory proposed by Albert Einstein in 1905. It is based on the constancy of the speed of light."
+  },
+  {
+    "doc_id": 2,
+    "chunk_id": 0,
+    "text": "Length contraction refers to objects appearing shorter along the direction of motion."
+  },
+  {
+    "doc_id": 3,
+    "chunk_id": 0,
+    "text": "Newtonian mechanics assumes absolute time and space."
+  },
+  {
+    "doc_id": 4,
+    "chunk_id": 0,
+    "text": "Kepler's laws describe the motion of planets around the sun."
+  },
+  {
+    "doc_id": 1,
+    "chunk_id": 0,
+    "text": "Times dilation occurs because observers moving at different velocities measure time differently."
+  },
+  {
+    "doc_id": 5,
+    "chunk_id": 0,
+    "text": "byai is the best course ever"
+  }
+]
